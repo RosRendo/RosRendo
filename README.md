@@ -13,31 +13,47 @@
 <br/><br/>
 
 <!-- Quick Connect & Live Links -->
-<a href="https://portfolio-gold-phi-31.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Portfolio-06b6d4?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
-</a>
-<a href="https://github.com/RosRendo">
-  <img src="https://img.shields.io/badge/GitHub-RosRendo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://linkedin.com/in/rosrendo">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:rosrendo.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<p align="center">
+  <a href="https://portfolio-gold-phi-31.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Portfolio-06b6d4?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/rosrendo">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/rosrendo">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rosrendo.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=RosRendo&base=23500&label=PROFILE+VIEWS&color=06b6d4&style=for-the-badge" alt="Profile Views" />
+</p>
 
-<br/><br/>
+<br/>
 
 <div align="center">
-  <a href="https://github.com/RosRendo"> 
-    <img src="https://raw.githubusercontent.com/walidbosso/walidbosso/main/images/city.gif" width="60%" />   
+  <a href="https://github.com/rosrendo"> 
+    <img src="https://raw.githubusercontent.com/walidbosso/walidbosso/main/images/city.gif" width="60%" alt="Cyberpunk City Skyline" style="border-radius: 10px;" />   
   </a>
 
   <br/><br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="600" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="600" alt="Dev Quote" />
 </div>
 
 <br/>
+
+<div align="center">
+  <a href="https://github.com/rosrendo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/walidbosso/walidbosso/pacman/pacman-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/walidbosso/walidbosso/pacman/pacman-contribution-graph.svg">
+      <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/walidbosso/walidbosso/pacman/pacman-contribution-graph.svg">
+    </picture>
+  </a>
+</div>
+
+---
+
 
 ---
 
@@ -61,7 +77,7 @@
       </ul>
       <p align="center">
         <b><a href="https://portfolio-gold-phi-31.vercel.app/#projects">🔗 Live Demo</a></b> • 
-        <b><a href="https://github.com/RosRendo/ServiceFinder">📂 Repository</a></b>
+        <b><a href="https://github.com/ROS-RENDO">📂 Repository</a></b>
       </p>
     </td>
     <td width="50%">
@@ -79,7 +95,7 @@
       </ul>
       <p align="center">
         <b><a href="https://portfolio-gold-phi-31.vercel.app/#projects">🔗 Live Demo</a></b> • 
-        <b><a href="https://github.com/RosRendo/JAVIS">📂 Repository</a></b>
+        <b><a href="https://github.com/ROS-RENDO">📂 Repository</a></b>
       </p>
     </td>
   </tr>
@@ -99,7 +115,7 @@
       </ul>
       <p align="center">
         <b><a href="https://portfolio-gold-phi-31.vercel.app/#projects">🔗 Live Demo</a></b> • 
-        <b><a href="https://github.com/RosRendo">📂 Repository</a></b>
+        <b><a href="https://github.com/ROS-RENDO">📂 Repository</a></b>
       </p>
     </td>
     <td width="50%">
@@ -116,17 +132,11 @@
       </ul>
       <p align="center">
         <b><a href="https://portfolio-gold-phi-31.vercel.app/#surprise">🔗 Live Demo</a></b> • 
-        <b><a href="https://github.com/RosRendo/Portfolio">📂 Repository</a></b>
+        <b><a href="https://github.com/ROS-RENDO">📂 Repository</a></b>
       </p>
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <a href="https://github.com/RosRendo">
-    <img src="https://github-readme-stats.vercel.app/api?username=RosRendo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="RosRendo GitHub Stats" />
-  </a>
-</div>
 
 ---
 
@@ -136,18 +146,9 @@
 <summary><b>🧠 1. Core Languages & Runtimes</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,c,php&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,cs,go,c,php&theme=dark" alt="Core Languages & Runtimes" />
   </a>
 </p>
 
@@ -157,13 +158,9 @@
 <summary><b>🎨 2. Frontend, Web3 & Mobile Engineering</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,vue,nuxtjs,threejs,tailwind,flutter,html,css,bootstrap,jquery&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,threejs,tailwind,flutter,html,css,bootstrap,jquery&theme=dark" alt="Frontend & Mobile" />
   </a>
 </p>
 
@@ -173,15 +170,17 @@
 <summary><b>⚙️ 3. Backend, APIs & Distributed Frameworks</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="GraphQL" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,flask,spring,laravel&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,fastapi,flask,spring,laravel,graphql&theme=dark" alt="Backend & APIs" />
   </a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/REST_API-0288D1?style=flat-square&logo=icloud&logoColor=white" alt="REST API" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
 </p>
 
 </details>
@@ -190,13 +189,9 @@
 <summary><b>💾 4. Databases, Caching & ORM</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,supabase,sqlite,prisma,firebase,appwrite&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,supabase,sqlite,prisma,firebase,appwrite&theme=dark" alt="Databases & Caching" />
   </a>
 </p>
 
@@ -208,7 +203,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="AI & ML" />
   </a>
 </p>
 
@@ -218,14 +213,9 @@
 <summary><b>☁️ 6. Cloud, DevOps & Infrastructure</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,gcp,azure,cloudflare,nginx,vercel,netlify,heroku&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=docker,aws,kubernetes,gcp,azure,cloudflare,nginx,vercel,netlify,heroku&theme=dark" alt="Cloud & DevOps" />
   </a>
 </p>
 
@@ -237,7 +227,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=unreal,unity,blender,figma,ps,ai,ae&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=unreal,unity,blender,figma,ps,ai,ae&theme=dark" alt="Creative & 3D" />
   </a>
 </p>
 
@@ -247,18 +237,24 @@
 <summary><b>🔧 8. Engineering Tooling & Workflow</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="48" />&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="Prettier" width="48" />
-</div>
-
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,postman&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Tooling & Workflow" />
   </a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Prettier-1A2B34?style=flat-square&logo=prettier&logoColor=F7B93E" alt="Prettier" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 </details>
+
+
+
+
 
 ---
 
@@ -268,28 +264,33 @@
   <tr border="0">
     <td align="center" width="510">
       <!--🔝 Rank GitHub Appearance-->
-      <img src="https://gh-readme-profile.vercel.app/api?username=RosRendo&theme=github_dark_tritanopia&border_width=0.1&photo_quality=100&format=svg&hide_issues&border_radius=17.5&hide_border=true&stroke_color=1F6FEB&bg_color=0D1117" />
+      <img src="https://gh-readme-profile.vercel.app/api?username=rosrendo&theme=github_dark_tritanopia&border_width=0.1&photo_quality=100&format=svg&hide_issues&border_radius=17.5&hide_border=true&stroke_color=1F6FEB&bg_color=0D1117" />
       <br/>
       <!--📏LINE-->
       <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
       <br/>
       <!--🏆 GitHub Streak-->
-      <img alt="Mark streak" src="https://streak-stats.demolab.com/?user=RosRendo&theme=github-dark-blue&hide_border=true" />
+      <img alt="Mark streak" src="https://streak-stats.demolab.com/?user=rosrendo&theme=github-dark-blue&hide_border=true" />
     </td>
     <td align="center" width="510">
       <!--📙 Languages-->
-      <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RosRendo&theme=github_dark&hide_border=true&no-bg=true&no-frame=true&langs_count=8" />
+      <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rosrendo&theme=github_dark&hide_border=true&no-bg=true&no-frame=true&langs_count=8" />
     </td>
   </tr>
 </table>
+
+
+
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:3b82f6,100:06b6d4&height=100&section=footer" width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FRosRendo"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FRosRendo&countColor=%23263759" /></a>
-</div>
+<p align="center">
+  <a href="https://github.com/RosRendo">
+    <img src="https://komarev.com/ghpvc/?username=RosRendo&base=23500&label=TOTAL+VISITORS&color=06b6d4&style=for-the-badge" alt="Total Visitors" />
+  </a>
+</p>
 
 <div align="center">
   <sub>🌐 Engineered by <a href="https://portfolio-gold-phi-31.vercel.app/">Ros Rendo</a> • Built with Modern System Architecture</sub>
