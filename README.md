@@ -14,7 +14,7 @@
 
 <!-- Quick Connect & Live Links -->
 <p align="center">
-  <a href="https://portfolio-gold-phi-31.vercel.app/">
+  <a href="https://portfolio-inky-ten-20.vercel.app">
     <img src="https://img.shields.io/badge/Live_Portfolio-06b6d4?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
   </a>
   <a href="https://github.com/rosrendo">
